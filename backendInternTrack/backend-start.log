@@ -1,0 +1,14 @@
+
+> backendinterntrack@1.0.0 dev
+> nodemon src/index.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/index.js`[39m
+◇ injected env (5) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Connected to PostgreSQL database
+Database connection successful: { database_name: 'postgres', connected_at: 2026-08-11T08:26:27.663Z }
+InternTrack API running at http://localhost:5002
+Connected to PostgreSQL database
